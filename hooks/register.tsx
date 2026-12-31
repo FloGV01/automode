@@ -33,7 +33,7 @@ const display = atom({ plugin: 'automode', key: 'display' } as const, {
 // ---------------------------------------------------------------- session state (reset on reload)
 
 // Version number shown in the band next to the model name.
-const VERSIONS: Record<string, string> = { Haiku: '5.5', Sonnet: '5.5', Opus: '5.5', Fable: '5.2' }
+const VERSIONS: Record<string, string> = { Haiku: '5.5', Sonnet: '5.6', Opus: '5.6', Fable: '5.2' }
 
 let mode: AutoModeMode = 'shadow'
 let task: Task | null = null

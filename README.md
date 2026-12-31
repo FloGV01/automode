@@ -21,7 +21,7 @@ Then run `/reload-plugins`.
 
 ## The band above the input
 
-`AutoMode [On|Off]   Sonnet 5.5 medium   Ultracode [On|Off]`
+`AutoMode [On|Off]   Sonnet 5.6 medium   Ultracode [On|Off]`
 
 - **AutoMode** in green: active. In orange: shadow mode. In red: off.
 - **Ultracode** in green: on. In grey: off.
